@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Blog Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>✈️ My Travel Blog</h1>
+    <nav>
+      <a href="#blog">Blog</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Blog Section -->
+  <section id="blog" class="blog">
+    <h2>🌍 Travel Stories</h2>
+    <article>
+      <h3>A Trip to the Mountains</h3>
+      <p>I recently explored the Himalayas and it was breathtaking. The fresh air, snowy peaks, and starry nights made it unforgettable!</p>
+    </article>
+    <article>
+      <h3>Relaxing at the Beach</h3>
+      <p>Walking on soft sand and listening to waves crashing is my idea of peace. Beaches are the best escape!</p>
+    </article>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="gallery-section">
+    <h2>📸 Travel Gallery</h2>
+    <div class="gallery">
+      <img src="images/mountain.jpeg" alt="Mountain">
+      <img src="images/beach.jpeg" alt="Beach">
+      <img src="images/forest.jpg" alt="Forest">
+      <img src="images/city.jpg" alt="City">
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>📩 Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 My Travel Blog | Designed with ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
